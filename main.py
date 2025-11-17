@@ -1,3 +1,5 @@
 from web.data import frameworks
-print(frameworks)
+import pandas
 
+print(frameworks)
+print(pandas)
